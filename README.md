@@ -18,7 +18,7 @@ An 8×1 MUX selects one of 8 inputs using 3 select lines (S2 S1 S0).
 
 Truth Table Concept:
 ```
-S2 S1 S0	Output
+S2 S1 S0 Output
 0  0  0	   d0
 0  0  1	   d1
 0  1  0	   d2
